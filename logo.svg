@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="52" fill="#0b1220"/>
+  <!-- network port jack -->
+  <rect x="48" y="64" width="144" height="112" rx="18" fill="none" stroke="#22d3a7" stroke-width="10"/>
+  <!-- pin teeth -->
+  <g fill="#22d3a7">
+    <rect x="66" y="44" width="12" height="20" rx="4"/>
+    <rect x="90" y="44" width="12" height="20" rx="4"/>
+    <rect x="114" y="44" width="12" height="20" rx="4"/>
+    <rect x="138" y="44" width="12" height="20" rx="4"/>
+    <rect x="162" y="44" width="12" height="20" rx="4"/>
+  </g>
+  <!-- bold N inside the port -->
+  <path d="M84 156 V92 h14 l36 40 V92 h16 v64 h-14 l-36 -40 v40 z" fill="#f8fafc"/>
+  <!-- link dots under the jack -->
+  <circle cx="86" cy="200" r="7" fill="#22d3a7"/>
+  <circle cx="120" cy="200" r="7" fill="#22d3a7" opacity="0.7"/>
+  <circle cx="154" cy="200" r="7" fill="#22d3a7" opacity="0.4"/>
+</svg>
